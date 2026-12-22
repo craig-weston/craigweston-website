@@ -99,4 +99,4 @@ h1{letter-spacing:-.04em!important;word-spacing:.08em}h2,.type-poster>div,.pullq
 .modal h2{font-size:clamp(1.7rem,3vw,2.3rem)!important}
 /* Measure the hero from the page, not the window, so a visible scrollbar can't push it out of line. */
 .hero{container-type:inline-size}
-@media(min-width:801px){.hero-copy{padding-left:max(var(--gutter),calc((100cqw - var(--layout-max))/2))!important}}
+@media(min-width:801px){.hero-copy{padding-left:max(var(--gutter),calc((min(100cqw,1600px) - var(--layout-max))/2))!important}}
