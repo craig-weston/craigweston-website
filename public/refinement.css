@@ -51,14 +51,14 @@ body p,body li{line-height:1.75}
 }
 .eyebrow,.smallcaps{font-size:.79rem!important;line-height:1.5!important;color:var(--seafoam)!important}
 .brand-text{font-family:var(--font-display);font-size:1rem!important;font-weight:750;letter-spacing:-.025em}
-.brand-text small{font-size:.66rem!important;letter-spacing:.06em!important;color:#ccdae5!important;line-height:1.5}
+.brand-text small{font-size:.75rem!important;letter-spacing:.06em!important;color:#ccdae5!important;line-height:1.5}
 .site-header{height:88px!important;isolation:isolate}
 .brand-mark{font-family:var(--font-display)!important; font-weight:700;font-size:1.1rem}
 .nav-links{gap:4px!important;padding:5px!important}
 .nav-links a{font-family:var(--font-body);font-size:.92rem!important;line-height:1.35!important;font-weight:650!important;letter-spacing:0!important;padding:13px 17px!important;min-height:46px;display:inline-flex;align-items:center;justify-content:center}
 .nav-links a:not(.active){color:#deebf2!important}.nav-links a.active,.nav-links a:hover{color:#111a27!important}
 .top-contact{font-size:.88rem!important;min-height:48px!important;font-weight:750}
-.social-mini-link{min-width:43px;min-height:44px;justify-content:center}.social-mini-link b{font-size:.7rem!important}
+.social-mini-link{min-width:43px;min-height:44px;justify-content:center}.social-mini-link b{font-size:.75rem!important}
 .btn,.button,.book-buy-link,.catalog-footer a,.shelf-links a,.library-amazon-link{
  font-family:var(--font-body);font-size:.91rem!important;font-weight:700!important;letter-spacing:0!important;line-height:1.35!important
 }
@@ -210,10 +210,10 @@ main:focus{outline:none}
  .library-card h3{font-size:1.04rem!important}
  .library-card-info p{font-size:.87rem!important}
  .library-amazon-link{font-size:.87rem!important}
- .library-number{font-size:.7rem!important;padding:3px 8px;top:10px;left:10px}
+ .library-number{font-size:.75rem!important;padding:3px 8px;top:10px;left:10px}
  .library-header-right .btn{width:auto}
  .signature-grid{grid-template-columns:1fr}.signature-copy h2{font-size:2rem!important}
- .brand-text small{font-size:.65rem!important}
+ .brand-text small{font-size:.75rem!important}
  .hero h1{font-size:clamp(3rem,11.6vw,4.6rem)!important}
  .hero-intro{font-size:1rem!important}
  .hero-socials a strong{display:inline}
@@ -243,7 +243,7 @@ main:focus{outline:none}
 
 
 /* v6 header cleanup */
-.brand-text small{font-size:.72rem!important;letter-spacing:.18em!important}
+.brand-text small{font-size:.75rem!important;letter-spacing:.18em!important}
 .social-mini-link{padding:0!important;width:42px;min-width:42px!important;justify-content:center!important}.social-mini-link b{display:none!important}.social-mini-link svg{width:18px;height:18px}
 .seal{display:none!important}
 .hero-image{background-position:62% center!important}

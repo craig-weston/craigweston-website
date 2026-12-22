@@ -6,7 +6,7 @@ from urllib.parse import urlsplit, unquote
 import re, sys
 
 ROOT=Path(__file__).resolve().parents[1]/'public'
-PAGES=['index.html','design.html','matchpoint.html','talk.html','books.html','ux-book.html','japan-books.html' ,'about.html','ux-audits.html']
+PAGES=['index.html','design.html','matchpoint.html','talk.html','books.html','ux-book.html','japan-books.html' ,'about.html','ux-audits.html','language-passports.html']
 errors=[]
 
 class Links(HTMLParser):
@@ -41,6 +41,18 @@ for stylesheet in ROOT.glob('*.css'):
     for u in re.findall(r'url\(\s*[\"\']?([^\)\"\']+)',doc):
         if u.startswith(('data:','https:','http:','#','%23')):continue
         if not (ROOT/u).is_file():errors.append(f'{stylesheet.name}: missing url {u}')
+
+# A page may only use classes that the stylesheets it loads actually define.
+# This catches a stale CSS bundle being published (it happened on 25 October 2026).
+UNSTYLED_OK={'tone-purple','audit-hero-copy','excerpt-pip'}
+def classes(css): return set(re.findall(r'\.([a-zA-Z_][\w-]*)',re.sub(r'url\([^)]*\)','',css)))
+for name in PAGES:
+    doc=(ROOT/name).read_text(encoding='utf-8')
+    if 'site-fixes.css' not in doc: errors.append(f'{name}: site-fixes.css is not linked')
+    have=classes(' '.join(re.findall(r'<style[^>]*>(.*?)</style>',doc,re.S)))
+    for sheet in re.findall(r'href="([\w.-]+\.css)"',doc): have|=classes((ROOT/sheet).read_text(encoding='utf-8'))
+    used={c for v in re.findall(r'class="([^"]*)"',doc) for c in v.split()}
+    for c in sorted(used-have-UNSTYLED_OK): errors.append(f'{name}: class "{c}" has no CSS in the stylesheets this page loads')
 
 print(f'Checked {len(PAGES)} pages and static assets.')
 if errors:

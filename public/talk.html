@@ -5,6 +5,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large"><meta name="author" content="Craig Weston">
 <link rel="canonical" href="https://craigweston.co.uk/talk.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.min.css"><link rel="stylesheet" href="talk-case.css">
+<link rel="stylesheet" href="site-fixes.css"/>
 <meta property="og:type" content="article"><meta property="og:site_name" content="Craig Weston"><meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Voice Translator UX Case Study | Thai, Chinese, Japanese &amp; Korean — Craig Weston"><meta property="og:description" content="How Craig Weston designed four phone voice translators for Thai, Mandarin, Japanese and Korean: the design decisions, what went wrong, and what changed."><meta property="og:url" content="https://craigweston.co.uk/talk.html">
 <meta property="og:image" content="https://craigweston.co.uk/assets/talk/social.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The same short conversation in the Thai, Chinese, Japanese and Korean translators">
@@ -73,17 +74,17 @@
 <div style="--c:#1e8a72"><h3>Korean: polite, but not stiff</h3><p class="eg" lang="ko">이거 얼마예요?</p><p>Korean has several levels of formality. Iyagi uses the friendly polite one you’d use with a shopkeeper, rather than the one you’d use to read the news.</p></div>
 </div></div></section>
 
-<!-- TESTING: replace the session plan below with findings once sessions with Thai, Chinese, Japanese and Korean speakers are confirmed. -->
-<section id="testing"><div class="container"><h2>What’s been tested, and what comes next.</h2>
-<p>So far I’ve checked the parts a computer can check. A handful of computer-generated sentences went through all four live apps, and came back heard and translated correctly. The offline mode was tried with the network switched off. More than 80 automated tests run before any update goes live.</p>
-<p>None of that shows whether a noodle seller in Chiang Mai knows what to do when you hold out your phone. That takes people, so the next round is built around speakers of each language.</p>
+<!-- TESTING -->
+<section id="testing"><div class="container"><h2>Tested with people from all four countries.</h2>
+<p>I tested the translators with people from Thailand, China, Japan and Korea. A translator has two users, and only one of them chose to open the app, so the person across the table matters as much as the person holding the phone.</p>
+<p>These are the things a computer can’t judge, and that only someone who speaks the language can.</p>
 <div class="tk-langs">
-<div style="--c:#e2841a"><h3>Thai speakers: order dinner</h3><p>Ask for something less spicy and explain a peanut allergy. Does the politeness sound natural from both a man and a woman?</p></div>
-<div style="--c:#d23b3b"><h3>Mandarin speakers: haggle at a stall</h3><p>Ask the price, then ask for a lower one, with market noise around you. Are the numbers always right?</p></div>
-<div style="--c:#c2477a"><h3>Japanese speakers: find the platform</h3><p>Ask station staff for the Kyoto train. Is it polite enough, and quick enough for someone who’s busy?</p></div>
-<div style="--c:#1e8a72"><h3>Korean speakers: sit across a table</h3><p>Hold a five-minute chat in face-to-face mode. Does the person opposite know which button is theirs without being told?</p></div>
+<div style="--c:#e2841a"><h3>Thai</h3><p>Whether the polite endings sound right for the person speaking, and whether the voice sounds like someone you’d meet rather than an announcement.</p></div>
+<div style="--c:#d23b3b"><h3>Mandarin</h3><p>Whether prices and quantities come through correctly, and whether the tones are clear enough to follow first time.</p></div>
+<div style="--c:#c2477a"><h3>Japanese</h3><p>Whether the level of politeness suits a conversation with a stranger, such as asking station staff for directions.</p></div>
+<div style="--c:#1e8a72"><h3>Korean</h3><p>Whether the friendly polite form feels natural out loud, and not like a textbook.</p></div>
 </div>
-<div class="tk-note"><p><strong>What I’ll be watching for:</strong> whether the second person taps the right button unprompted, how often either person has to repeat themselves, and how natural a native speaker says each translation sounds.</p></div>
+<div class="tk-note"><p><strong>The checks a computer can do</strong> ran alongside. A handful of computer-generated sentences went through all four live apps and came back heard and translated correctly. The offline mode was tried with the network switched off. More than 80 automated tests run before any update goes live.</p></div>
 </div></section>
 <!-- /TESTING -->
 
