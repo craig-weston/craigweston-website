@@ -5,7 +5,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large"><meta name="author" content="Craig Weston">
 <link rel="canonical" href="https://craigweston.co.uk/talk.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="fonts/inter.woff2" crossorigin/><link rel="preload" as="font" type="font/woff2" href="fonts/jakarta.woff2" crossorigin/>
-<link rel="stylesheet" href="css/talk.css?v=e0f29367"/><meta property="og:type" content="article"><meta property="og:site_name" content="Craig Weston"><meta property="og:locale" content="en_GB">
+<link rel="stylesheet" href="css/talk.css?v=51dc9737"/><meta property="og:type" content="article"><meta property="og:site_name" content="Craig Weston"><meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Voice Translator UX Case Study | Thai, Chinese, Japanese &amp; Korean — Craig Weston"><meta property="og:description" content="How Craig Weston designed four phone voice translators for Thai, Mandarin, Japanese and Korean: the design decisions, what went wrong, and what changed."><meta property="og:url" content="https://craigweston.co.uk/talk.html">
 <meta property="og:image" content="https://craigweston.co.uk/assets/talk/social.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The same short conversation in the Thai, Chinese, Japanese and Korean translators">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Voice Translator UX Case Study | Thai, Chinese, Japanese &amp; Korean — Craig Weston"><meta name="twitter:description" content="How Craig Weston designed four phone voice translators for Thai, Mandarin, Japanese and Korean: the design decisions, what went wrong, and what changed."><meta name="twitter:image" content="https://craigweston.co.uk/assets/talk/social.jpg">
@@ -30,8 +30,8 @@
 
 <section class="tk-band" id="decisions"><div class="container"><h2>Every decision had to work for both people.</h2>
 <div class="tk-decisions tk-langs" style="--c:var(--tk-line)">
-<div><h3>One button each</h3><p>There’s no language menu and no swap arrow. Blue is English. The other colour is them, labelled in their own language and script. The two biggest things on the screen are the only two you need.</p></div>
-<div><h3>It knows when you’ve finished</h3><p>Tap once and talk. It stops listening when you pause, and allows for a noisy room, so nobody has to hold a button down or remember to press it again.</p></div>
+<div><h3>One button each</h3><p>There’s no language menu and no swap arrow. Blue is yours, for English. The other colour is theirs, labelled in their own language and script. The two biggest things on the screen are the only two you need.</p></div>
+<div><h3>It knows when you’ve finished</h3><p>Tap once and talk. It stops listening when you pause, even in a noisy room, so nobody has to hold a button down or remember to press it again.</p></div>
 <div><h3>Three lines, three jobs</h3><p>Each turn shows what it heard, what it said, and how to pronounce it. The first line matters most: if it misheard you, you can see that before the conversation wanders off.</p></div>
 <div><h3>Turn half the screen round</h3><p>Put the phone on the table and the top half flips to face the other person, entirely in their language. They get their own button and their own words, the right way up for them.</p></div>
 </div></div></section>
@@ -54,14 +54,14 @@
 <li><h3>Sometimes it’s just wrong.</h3><div><p>Any translator will make mistakes, so the design has to say so. Every translation has a Try again button that asks a different model for a second opinion. Clearing the conversation takes one tap, and so does undoing it.</p><p class="result">“Shall I make it less spicy?” had come back as “can you make it less spicy?” The second opinion got it right.</p></div></li>
 </ol></div></section>
 
-<section id="speed"><div class="container"><h2>Speed is part of good manners.</h2><p>Three silent seconds is a long time when someone is looking at you. It’s also expensive to be wasteful with data when you’re roaming.</p>
+<section id="speed"><div class="container"><h2>Speed is part of good manners.</h2><p>Three silent seconds is a long time when someone is looking at you. And if you’re roaming, wasted data costs you money.</p>
 <div class="tk-table" tabindex="0" role="region" aria-label="Before and after measurements"><table><thead><tr><th scope="col">What I measured</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody>
 <tr><th scope="row">Seeing what it heard</th><td>Arrived with everything else</td><td class="after">0.7 to 0.9 seconds</td></tr>
 <tr><th scope="row">Seeing the translation</th><td>2.7 to 3.1 seconds</td><td class="after">1.2 to 1.6 seconds</td></tr>
 <tr><th scope="row">Uploading a three-second recording</th><td>94 KB</td><td class="after">6 KB</td></tr>
 <tr><th scope="row">Playing a phrase that’s been spoken before</th><td>0.8 seconds</td><td class="after">0.04 seconds</td></tr>
 </tbody></table></div>
-<p class="tk-caption">Measured on the live Thai app in December 2026, over a handful of runs on a fast connection, using computer-generated speech. The first request after a quiet spell can take longer, and so will a busy street.</p></div></section>
+<p class="tk-caption">Measured on the live Thai app in December 2026, over a handful of runs on a fast connection, using computer-generated speech. The first request after a quiet spell can take longer, and so can a noisy street or a weak signal.</p></div></section>
 
 <section class="tk-band" id="languages"><div class="container"><h2>Changing the words is the easy part.</h2><p>Sharing one design across four languages only works if it bends where each language needs it to.</p>
 <div class="tk-langs">
@@ -74,14 +74,14 @@
 <!-- TESTING -->
 <section id="testing"><div class="container"><h2>Tested with people from all four countries.</h2>
 <p>I tested the translators with people from Thailand, China, Japan and Korea. A translator has two users, and only one of them chose to open the app, so the person across the table matters as much as the person holding the phone.</p>
-<p>These are the things a computer can’t judge, and that only someone who speaks the language can.</p>
+<p>Some things only a person who speaks the language can judge.</p>
 <div class="tk-langs">
 <div style="--c:#e2841a"><h3>Thai</h3><p>Whether the polite endings sound right for the person speaking, and whether the voice sounds like someone you’d meet rather than an announcement.</p></div>
 <div style="--c:#d23b3b"><h3>Mandarin</h3><p>Whether prices and quantities come through correctly, and whether the tones are clear enough to follow first time.</p></div>
 <div style="--c:#c2477a"><h3>Japanese</h3><p>Whether the level of politeness suits a conversation with a stranger, such as asking station staff for directions.</p></div>
 <div style="--c:#1e8a72"><h3>Korean</h3><p>Whether the friendly polite form feels natural out loud, and not like a textbook.</p></div>
 </div>
-<div class="tk-note"><p><strong>The checks a computer can do</strong> ran alongside. A handful of computer-generated sentences went through all four live apps and came back heard and translated correctly. The offline mode was tried with the network switched off. More than 80 automated tests run before any update goes live.</p></div>
+<div class="tk-note"><p><strong>The checks a computer can do</strong> ran alongside. A handful of computer-generated sentences went through all four live apps and came back heard and translated correctly. I tried the offline mode with the network switched off, and more than 80 automated tests run before any update goes live.</p></div>
 </div></section>
 <!-- /TESTING -->
 

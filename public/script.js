@@ -7,7 +7,7 @@
  const modal=$('#purchase-modal');
  let beforeModal=null;
  function closeModal(){if(!modal||!modal.classList.contains('open'))return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';beforeModal?.focus?.();beforeModal=null}
- function openModal(book,amazon){if(!modal)return;beforeModal=document.activeElement; $('#purchase-title').textContent='Make '+book+' yours.';const a=$('#modal-amazon');if(amazon){a.hidden=false;a.href=amazon}else{a.hidden=true}const direct=$('#modal-direct');direct.href='mailto:craig.weston1@gmail.com?subject='+encodeURIComponent('Direct book order enquiry: '+book);modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('[data-close-modal]',modal)?.focus()}
+ function openModal(book,amazon){if(!modal)return;beforeModal=document.activeElement; $('#purchase-title').textContent='Get your copy of '+book+'.';const a=$('#modal-amazon');if(amazon){a.hidden=false;a.href=amazon}else{a.hidden=true}const direct=$('#modal-direct');direct.href='mailto:craig.weston1@gmail.com?subject='+encodeURIComponent('Direct book order enquiry: '+book);modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('[data-close-modal]',modal)?.focus()}
  $$('[data-buy]').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.buy,b.dataset.amazon)));
  $$('[data-close-modal]').forEach(b=>b.addEventListener('click',closeModal));
  modal?.addEventListener('click',e=>{if(e.target===modal)closeModal()});
