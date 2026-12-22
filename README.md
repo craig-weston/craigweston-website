@@ -48,11 +48,11 @@ See `DEPLOY.md` for step-by-step details. Do not update existing production DNS 
 - Genuine short excerpts from the supplied UX manuscript, clearly attributed.
 - Project enquiry form composed using the visitor's email application (no server collection).
 - Contrast fixes and responsive audits across seven pages.
-- `finish.css` and `finish.js` loaded after the existing site assets.
+- `finish.js` loaded after the existing site scripts.
 
 ## Performance and search
 
-This static site is optimised for low network overhead and reliable discovery. The production pages use a single, cached CSS bundle (with a separate MatchPoint bundle); catalogue images use responsive 480px thumbnails; all images have intrinsic dimensions and accessible alternatives; and each page has unique canonical metadata and JSON-LD. The Japanese cover illustrations retain full-resolution originals for larger displays. See [`PERFORMANCE-SEO.md`](PERFORMANCE-SEO.md) for methodology, byte-size comparisons, deployment headers and verification limitations.
+Each page loads one small stylesheet from `public/css`, holding only the rules that page uses. **Edit the CSS in `src/css`, never in `public/css`**, then run `npm install` once and `npm run build`. Pictures are AVIF with a WebP fallback, made from the originals in `src/images` by `scripts/build_images.py`. Fonts are small subsets served from `public/fonts`. If you add Japanese characters that are new to the site, the font subset needs remaking. See [`PERFORMANCE-SEO.md`](PERFORMANCE-SEO.md).
 
 ```bash
 python3 scripts/check_site.py

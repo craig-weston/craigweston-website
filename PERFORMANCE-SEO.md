@@ -1,3 +1,14 @@
+# Performance and layout audit · 22 December 2026
+
+- **Lost fixes restored.** The 25 October release (`8d0708b`) shipped older copies of both CSS bundles and undid the 23 October spacing and image fixes. They are merged back. `check_site.py` now fails if a page uses a class its stylesheet does not define.
+- **CSS:** one purged file per page, 7–14 KB compressed (previously 27–33 KB). Built by `scripts/build_css.mjs`.
+- **Fonts:** Google Fonts replaced by three self-hosted subsets, 44 KB in total; the Japanese one loads only where it is needed.
+- **Images:** AVIF at the sizes actually shown, WebP fallback, unused files removed.
+- **Caching:** CSS and fonts are cached for a year; CSS links carry a content hash, so changes appear at once.
+- **Local Lighthouse, mobile profile:** home 99, books 100, MatchPoint 100 for performance; 100 for accessibility, best practice and SEO on all three. Local results, not field data.
+
+The October notes below describe the previous setup.
+
 # Website performance and SEO release audit · 23 October 2026
 
 This release prioritises genuine reading speed, stable layouts and useful search metadata. It does **not** claim a Google Lighthouse score or guarantee search rankings. Test the public URL with Lighthouse/PageSpeed Insights after DNS/edge deployment has propagated, including the mobile profile and Core Web Vitals field data.

@@ -5,7 +5,7 @@ from pathlib import Path
 import json,re,sys,xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]/'public'
-PAGES=['index.html','design.html','matchpoint.html','books.html','ux-book.html','japan-books.html' ,'about.html','ux-audits.html']
+PAGES=['index.html','design.html','matchpoint.html','talk.html','books.html','ux-book.html','japan-books.html' ,'about.html','ux-audits.html','language-passports.html']
 BASE='https://craigweston.co.uk/'
 errors=[];titles=set();descs=set()
 class Tags(HTMLParser):
@@ -41,7 +41,7 @@ for page in PAGES:
  if ms.get('robots','').startswith('noindex'):errors.append(page+': unexpectedly noindex')
  if not props.get('og:image') or not ms.get('twitter:image'):errors.append(page+': missing social image metadata')
  if not p.json_scripts:errors.append(page+': no structured data')
- if not any(x.get('href')==('matchpoint.min.css' if page=='matchpoint.html' else 'site.min.css') for x in p.links):errors.append(page+': missing optimized CSS')
+ if not any((x.get('href') or '').startswith('css/'+page[:-5]+'.css?v=') for x in p.links):errors.append(page+': missing optimized CSS')
  for i,im in enumerate(p.images):
   if im.get('alt') is None:errors.append(f'{page}: image {i} missing alt text')
   if not im.get('width') or not im.get('height'):errors.append(f'{page}: image {i} missing intrinsic dimensions')
