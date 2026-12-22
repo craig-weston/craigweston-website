@@ -1,0 +1,99 @@
+/* Site-wide layout corrections, December 2026 audit. Loaded last on every page. */
+
+/* One left and right edge for header, content and footer. */
+.header-inner,.audit-page .container,.audit-promo .container,.audit-design-nudge .container{width:min(var(--layout-max,1240px),calc(100% - var(--gutter,22px)*2))!important}
+
+/* Buttons that sit side by side always have air around them. */
+.btn+.btn{margin-left:0}
+.mp-hero-grid .btn{margin:0 10px 12px 0!important}
+
+/* Small label, then heading: same distance everywhere. */
+.mp-visual-grid .eyebrow+h2,.audit-page .footer-pre .eyebrow+h2,.purchase-option .eyebrow+h3{margin-top:18px!important}
+.audit-evidence h2{margin-bottom:22px!important}
+.manifesto-translation{margin-top:26px;font-size:.85rem;line-height:1.6;color:#c0cedb}
+
+/* Two-tone headings: the accent line stays in the site typeface. */
+.audit-page h1 em,.audit-page h2 em,.audit-promo h2 em,.audit-design-nudge h2 em,.reader-lab h2 em,.mp-friend-top h2 em{font-family:var(--font-display)!important;font-weight:inherit!important;font-style:normal!important}
+.atlas .chapter-title em,.atlas h1 em{font-family:var(--font-display)!important;font-weight:inherit!important}
+
+/* Footer */
+.footer .circle-arrow{justify-content:center;align-items:center;padding:0}
+.footer-top h4{margin:0 0 14px!important;letter-spacing:0!important}
+.footer-top a{margin:0!important;padding:5px 0;min-height:44px}
+@media(min-width:1041px){.footer-top{grid-template-columns:1.35fr 1fr 1.25fr 1fr!important}.footer-top h4{white-space:nowrap}}
+@media(max-width:640px){.footer-top>div:nth-child(2) h4,.footer-top>div:nth-child(3) h4{min-height:2.8em}}
+.brand-text small{font-size:.6875rem!important}
+
+/* Homepage */
+.library-vertical-kanji{white-space:nowrap}
+.library-card-cover{padding-top:50px!important}
+
+/* Books */
+.reader-lab__kicker{color:#4d6157}
+.japan-bento img{top:26px!important;right:26px!important;height:auto!important;width:clamp(104px,25%,150px)!important;transform:rotate(7deg)}
+.bento-graphic{right:4%}
+@media(max-width:640px){.books-bento-card{gap:200px}}
+
+/* Japan collection */
+.page-hero .chapter-num{bottom:22px;line-height:1;font-style:normal;font-family:var(--font-jp);opacity:.16;white-space:nowrap}
+.breadcrumbs,.breadcrumbs a{font-size:.8rem!important;letter-spacing:.06em;color:#c0cedb!important}
+.breadcrumbs a{padding-inline:0 4px}
+.amazon-store-banner{margin-top:44px}
+.catalogue-note{padding-inline:0!important;font-size:.92rem!important}
+.japan-feature-grid img{height:auto!important}
+
+/* UX book */
+.reading-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:20px}
+.reading-card .reading-symbol{margin:12px 0 4px}
+.excerpt-notice{padding:20px 24px;margin-top:20px}
+.excerpt-notice p{margin:4px 0 0}
+@media(max-width:900px){.reading-grid{grid-template-columns:1fr;gap:16px}}
+
+/* Design */
+.type-poster{overflow:hidden}
+.type-poster>div{white-space:nowrap;font-size:clamp(3.6rem,8.2vw,7.4rem)!important}
+.japan-sources{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.japan-sources a{margin:0}
+
+/* UX audits */
+.audit-roi-key>span{flex:none;white-space:nowrap}
+.audit-stat-line{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr)!important}
+.audit-stat-line .audit-stat-word{font-size:clamp(1.6rem,2.3vw,2.2rem)!important;letter-spacing:-.03em!important}
+@media(max-width:640px){.audit-stat-line{grid-template-columns:1fr!important}}
+
+/* About */
+.about-interests .interest{border-radius:18px}
+@media(max-width:800px){.about-hero-grid .portrait-frame{margin-inline:auto}}
+
+/* Language Passports */
+.atlas .reasons{margin-top:56px}
+
+/* MatchPoint */
+.mp-case-nav a{flex:0 0 auto;font-size:.8rem;min-height:44px}
+.mp-case-nav a small{color:#8fa5b5}
+.mp-friend-features .mp-friend-top h2{font-size:clamp(2.15rem,4vw,3.7rem)}
+.mp-app-today{flex:none}
+@media(max-width:640px){
+ .mp-hero-art:before{display:none}
+ .demo-scoreboard :is(span,div,th){word-break:normal;overflow-wrap:normal}
+ .mp-case-nav-inner{gap:24px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+}
+.shop-card{border-radius:18px}
+.shop-card .eyebrow+h3{margin-top:14px!important}
+@media(max-width:640px){.player-head span{letter-spacing:.04em!important;white-space:nowrap}}
+@media(max-width:640px){
+ .japan-bento img{top:64px!important}
+ .mp-app-topbar,div:has(>.mp-app-today){flex-wrap:wrap;gap:12px}
+ .mp-app-breadcrumb{white-space:nowrap}
+}
+.reader-lab [aria-pressed=true] span,.reader-lab [aria-selected=true] span,.reader-lab .active span,.reader-lab .is-active span{color:#4a5a52!important}
+picture{display:contents}source{display:none}
+/* Book covers hold their shape before the picture arrives. */
+.library-card-cover img,.catalogue-grid .catalog-visual img,.books-bento-card img{aspect-ratio:auto 2/3!important}
+@media(max-width:800px){.hero-image{background-image:linear-gradient(0deg,rgba(5,15,27,.25),rgba(5,15,27,.06)),url(../img/hero-ux-japan-900.avif)!important}}
+/* Tight display type still needs clear gaps between words. */
+h1{letter-spacing:-.04em!important;word-spacing:.08em}h2,.type-poster>div,.pullquote p{letter-spacing:-.03em!important;word-spacing:.07em}h3,h4{letter-spacing:-.012em!important}
+.footer-pre .eyebrow+h2,.final-cta .eyebrow+h2{margin-top:18px!important}
+.catalogue-grid>.catalog-card.hidden{display:none}
+.modal .close{color:var(--bone)}
+.modal h2{font-size:clamp(1.7rem,3vw,2.3rem)!important}

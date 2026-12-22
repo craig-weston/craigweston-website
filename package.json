@@ -1,0 +1,1 @@
+{"name":"craigweston-website","private":true,"type":"module","scripts":{"build":"node scripts/build_css.mjs"},"devDependencies":{"lightningcss":"^1.29.0","postcss":"^8.5.0","postcss-selector-parser":"^7.0.0"}}
