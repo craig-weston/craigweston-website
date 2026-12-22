@@ -4,28 +4,28 @@
  const $$=(selector,root=document)=>[...root.querySelectorAll(selector)];
  const flows={
   player:{code:'PL–01',title:'Plan and play a match',steps:[
-   ['Open MatchPoint','Entry point','Know immediately what matters next.','A home screen prioritises the nearest fixture over secondary content.','Can players find their next match without searching?'],
+   ['Open MatchPoint','Entry point','Know immediately what matters next.','The home screen puts the next fixture ahead of everything else.','Can players find their next match without searching?'],
    ['Next fixture','Planning','See which game I have coming up.','One next-match card with opponent, sport and status.','Can a player recognise their next match at a glance?'],
-   ['View court & time','Wayfinding','Find my court and start time before leaving home.','Venue, court number, time and opponent are grouped at the top.','Do people locate court and time in under a few seconds?'],
-   ['Arrive & play','In the moment','Focus on the game rather than admin.','Minimal controls, fast feedback and visible match state.','Can the interface be used courtside with minimal disruption?'],
-   ['Record score','Scorekeeping','Keep an accurate record throughout the match.','Sport-specific point scoring with undo and confirmation.','Can players recover confidently from a mistaken tap?'],
+   ['View court & time','Wayfinding','Find my court and start time before leaving home.','Venue, court number, time and opponent are grouped at the top.','Can people find their court and time within a few seconds?'],
+   ['Arrive & play','In the moment','Focus on the game rather than admin.','Minimal controls, fast feedback and visible match state.','Can people use it courtside without holding up the game?'],
+   ['Record score','Scorekeeping','Keep an accurate record throughout the match.','Sport-specific point scoring with undo and confirmation.','Can players easily undo a mistaken tap?'],
    ['Follow standings','After play','Know where my team stands and when I play next.','Verified results feed a table and future fixture list.','Do players trust result status and find the next fixture?']
   ]},
   captain:{code:'TC–02',title:'Coordinate a team',steps:[
    ['Open team hub','Overview','Understand what the team needs this week.','A team-first dashboard lists outstanding tasks and next fixtures.','Does the next action stand out?'],
    ['Review schedule','Fixtures','Know which matches, courts and start times are booked.','A single schedule groups matches by date and venue.','Can a captain spot an overlap or time change?'],
-   ['Check players','Availability','Know who can attend a scheduled match.','An availability step makes readiness visible before play.','What level of coordination is needed by different clubs?'],
-   ['Confirm line-up','Preparation','Make player assignments clear.','A simple, reviewable team list linked to each fixture.','Does the flow work for doubles as well as singles?'],
+   ['Check players','Availability','Know who can attend a scheduled match.','Players say whether they can make it, so gaps show up early.','How much organising do different clubs need?'],
+   ['Confirm line-up','Preparation','Make it clear who’s playing.','A simple, reviewable team list linked to each fixture.','Does the flow work for doubles as well as singles?'],
    ['Submit result','After match','Record what happened without duplicate messages.','A result submission flow with review and confirmation.','Can captains spot and correct score errors?'],
    ['See league table','Outcome','Track progress and the next scheduled game.','Fixtures, results and rankings remain connected.','Does the table reflect the league rules people expect?']
   ]},
   organiser:{code:'LO–03',title:'Run a league',steps:[
-   ['Create season','Setup','Set up teams and format without repeating admin.','A guided league configuration and settings review.','Which league formats require custom rules?'],
-   ['Register teams','Participants','Know who is taking part.','Team and participant records use consistent data fields.','What minimum information is required?'],
+   ['Create season','Setup','Set up teams and format without repeating admin.','A guided setup, with a check of the settings at the end.','Which league formats require custom rules?'],
+   ['Register teams','Participants','Know who is taking part.','Every team and player is recorded the same way.','What minimum information is required?'],
    ['Assign courts','Scheduling','Allocate court, venue and time without clashes.','A schedule with conflict cues and clear publishing state.','Can organisers see competing court bookings?'],
    ['Publish fixtures','Communication','Tell everyone where and when they need to play.','One publish action updates the player and captain views.','How should late changes be communicated?'],
    ['Review results','Governance','Verify scores before standings change.','A simple review queue separates submitted from verified.','Who has authority to approve or dispute a score?'],
-   ['Update standings','Transparency','Keep rankings and future games current.','Confirmed results recalculate the league view.','Do ties and points rules match the league agreement?']
+   ['Update standings','Transparency','Keep rankings and future games current.','Confirmed results update the table automatically.','Do ties and points rules match the league agreement?']
   ]}
  };
  const flow=$('#mp-flow-explorer');
